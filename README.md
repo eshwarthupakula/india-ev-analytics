@@ -14,6 +14,7 @@ End-to-end data pipeline and dashboard analysing electric car registrations in I
 - **Gold:** market share, rank, YoY growth and cumulative registrations (`src/build_gold.py`)
 - **Charts:** matplotlib visuals in `outputs/charts/` (`src/make_charts.py`)
 - **Dashboard:** Streamlit app with year selector (`app.py`)
+- Power BI: 2-page dashboard with DAX measures for market share and brand rank (powerbi/EV_Dashboard.pbix)
 
 ## Run it
 ```bash
@@ -25,4 +26,4 @@ streamlit run app.py
 ```
 
 ## Tech stack
-Python, pandas, matplotlib, Altair, Streamlit, Parquet
+Python, pandas, matplotlib, Altair, Streamlit, Parquet, Power BI, DAX
