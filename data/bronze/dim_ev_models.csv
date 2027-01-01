@@ -1,0 +1,72 @@
+model_id,oem_clean,model_name,launch_year,segment,battery_kwh,range_km,price_lakh,status
+EV01,Reva Electric,Reva,2001,Micro Hatchback,9.6,80,3.50,Discontinued
+EV02,Mahindra,Mahindra e2o,2013,Hatchback,10.0,110,5.96,Discontinued
+EV03,Mahindra,Mahindra eVerito,2016,Sedan,13.9,140,9.50,Discontinued
+EV04,Hyundai,Hyundai Kona Electric,2019,Compact SUV,39.2,452,23.71,Discontinued
+EV05,Tata Motors,Tata Nexon EV,2020,Compact SUV,30.2,312,13.99,Active
+EV06,MG Motor,MG ZS EV,2020,Mid SUV,44.5,419,20.88,Active
+EV07,Tata Motors,Tata Tigor EV,2021,Sedan,26.0,306,12.49,Active
+EV08,Tata Motors,Tata Tiago EV,2022,Hatchback,24.0,315,8.49,Active
+EV09,BYD,BYD Atto 3,2022,Mid SUV,60.5,521,33.99,Active
+EV10,Mahindra,Mahindra XUV400,2023,Compact SUV,39.4,456,15.99,Active
+EV11,MG Motor,MG Comet EV,2023,Micro Hatchback,17.3,230,7.98,Active
+EV12,Citroen,Citroen eC3,2023,Hatchback,29.2,320,11.50,Active
+EV13,Hyundai,Hyundai Ioniq 5,2023,Premium SUV,72.6,631,44.95,Active
+EV14,Kia,Kia EV6,2022,Premium SUV,77.4,708,59.95,Active
+EV15,Tata Motors,Tata Punch EV,2024,Compact SUV,35.0,421,10.99,Active
+EV16,Tata Motors,Tata Curvv EV,2024,Coupe SUV,55.0,585,17.49,Active
+EV17,MG Motor,MG Windsor EV,2024,CUV,38.0,332,13.50,Active
+EV18,BYD,BYD Seal,2024,Sedan,82.5,650,41.00,Active
+EV19,Mahindra,Mahindra BE 6,2025,Coupe SUV,59.0,535,18.90,Active
+EV20,Mahindra,Mahindra XEV 9e,2025,Coupe SUV,59.0,542,21.90,Active
+EV21,Hyundai,Hyundai Creta Electric,2025,Mid SUV,42.0,390,17.99,Active
+EV22,Tata Motors,Tata Harrier EV,2025,Mid SUV,65.0,538,21.49,Active
+EV23,MG Motor,MG Cyberster,2025,Sports Car,77.0,580,72.49,Active
+EV24,BYD,BYD Sealion 7,2025,Mid SUV,82.5,567,48.90,Active
+EV25,VinFast,VinFast VF6,2025,Compact SUV,59.6,468,16.49,Active
+EV26,VinFast,VinFast VF7,2025,Mid SUV,70.8,510,20.89,Active
+EV27,Tesla,Tesla Model Y,2025,Premium SUV,60.0,500,59.89,Active
+EV28,Maruti Suzuki,Maruti e Vitara,2026,Mid SUV,49.0,440,16.19,Active
+EV29,Jaguar,Jaguar I-Pace,2021,Premium SUV,90.0,470,105.90,Active
+EV30,Audi,Audi e-tron,2021,Premium SUV,95.0,359,99.99,Discontinued
+EV31,Mercedes-Benz,Mercedes EQC,2020,Premium SUV,80.0,445,99.50,Discontinued
+EV32,Porsche,Porsche Taycan,2021,Sports Sedan,79.2,388,150.00,Active
+EV33,BMW,BMW iX,2021,Premium SUV,76.6,425,115.90,Active
+EV34,Volvo,Volvo XC40 Recharge,2022,Premium SUV,78.0,418,56.90,Active
+EV35,MINI,MINI Cooper SE,2022,Hatchback,32.6,270,47.20,Active
+EV36,Mercedes-Benz,Mercedes EQS,2022,Premium Sedan,107.8,857,155.00,Active
+EV37,BMW,BMW i4,2022,Sports Sedan,83.9,590,72.50,Active
+EV38,Audi,Audi Q8 e-tron,2023,Premium SUV,114.0,582,107.76,Active
+EV39,BMW,BMW iX1,2023,Premium SUV,66.5,438,66.90,Active
+EV40,Mercedes-Benz,Mercedes EQE SUV,2023,Premium SUV,90.6,550,137.50,Active
+EV41,Lotus,Lotus Eletre,2023,Premium SUV,112.0,600,255.00,Active
+EV42,Kia,Kia EV9,2024,Premium SUV,99.8,561,129.90,Active
+EV43,Porsche,Porsche Macan EV,2024,Premium SUV,100.0,591,121.00,Active
+EV44,Volvo,Volvo EX30,2025,Compact SUV,69.0,480,39.99,Active
+EV45,Lotus,Lotus Emeya,2025,Sports Sedan,102.0,610,255.00,Active
+EV46,Mercedes-Benz,Mercedes EQA,2024,Premium SUV,70.5,560,66.00,Active
+EV47,BMW,BMW i7,2023,Premium Sedan,101.7,625,195.00,Active
+EV48,Audi,Audi e-tron GT,2021,Sports Sedan,93.4,481,179.99,Active
+EV49,Rolls-Royce,Rolls-Royce Spectre,2024,Premium Coupe,102.0,530,750.00,Active
+EV50,Maserati,Maserati Grecale Folgore,2026,Premium SUV,105.0,590,190.00,Active
+EV51,Lexus,Lexus ES Electric,2026,Premium Sedan,74.7,685,91.20,Active
+EV52,Toyota,Toyota Urban Cruiser Ebella,2026,Mid SUV,49.0,440,23.60,Active
+EV53,Honda,Honda Alpha,2026,Mid SUV,51.3,501,18.99,Active
+EV54,Denza,Denza D9,2026,Luxury MPV,103.0,730,90.00,Active
+EV55,Denza,Denza Z9 GT,2026,Sports Sedan,100.0,630,156.80,Active
+EV56,Vayve Mobility,Vayve Eva,2026,Micro Hatchback,14.0,250,3.99,Active
+EV57,PMV Electric,PMV EaS-E,2023,Micro Hatchback,10.0,200,4.79,Active
+EV58,Strom Motors,Strom R3,2023,Micro Hatchback,15.0,200,4.50,Active
+EV59,Kia,Kia Carens Clavis EV,2025,MPV,42.0,404,17.99,Active
+EV60,Kia,Kia Syros EV,2026,Compact SUV,42.0,443,13.50,Active
+EV61,MG Motor,MG M9,2025,Luxury MPV,90.0,548,69.90,Active
+EV62,MG Motor,MG Hector Tomahawk EV,2026,Mid SUV,69.2,517,19.50,Active
+EV63,BYD,BYD eMax 7,2024,MPV,71.8,530,26.90,Active
+EV64,Mahindra,Mahindra XUV 3XO EV,2026,Compact SUV,39.4,351,13.89,Active
+EV65,Mahindra,Mahindra XEV 9S,2025,Mid SUV,59.0,521,19.95,Active
+EV66,Tata Motors,Tata Sierra EV,2026,Mid SUV,55.0,500,18.79,Active
+EV67,Volvo,Volvo EX90,2026,Premium SUV,111.0,590,126.00,Active
+EV68,BMW,BMW i5,2024,Premium Sedan,81.2,516,119.50,Active
+EV69,Mercedes-Benz,Mercedes CLA Electric,2026,Premium Sedan,85.0,694,55.00,Active
+EV70,Mercedes-Benz,Mercedes GLC Electric,2026,Premium SUV,94.0,711,78.50,Active
+EV71,VinFast,VinFast VF MPV 7,2026,MPV,60.1,517,20.39,Active
