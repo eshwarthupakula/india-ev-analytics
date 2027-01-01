@@ -1,6 +1,6 @@
 # India EV Car Market Analytics
 
-![EV Dashboard](dashboard2.png)
+![EV Dashboard](dashboard3.png)
 
 
 End-to-end data pipeline and dashboard analysing electric car registrations in India (2013-2026), built from VAHAN data.
